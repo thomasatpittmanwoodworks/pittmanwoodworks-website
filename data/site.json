@@ -1,23 +1,23 @@
 {
-  "facebook": "https://www.facebook.com/pittmanwoodworks/",
-  "leadTime": "2-4 weeks ",
   "logo": "/images/uploads/pw-final_pw-icon-variation2-navy.png",
-  "phone": "(469) 375-0495",
-  "hours": "",
-  "instagram": "https://www.instagram.com/pittmanwoodworks/",
   "favicon": "/images/uploads/pw-final_pw-icon-variation2-navy.png",
-  "googleRating": "4.9 ",
-  "notice": "Now scheduling installs for Summer 2027",
+  "phone": "(469) 375-0495",
+  "email": "office@pittmanwoodworks.com",
+  "address1": "8212 Northeast Pkwy, Ste 100",
+  "address2": "North Richland Hills, TX 76182",
+  "hours": "",
   "credentials": [
     "Licensed, bonded & insured",
     "Family owned",
     "Serving All of Texas"
   ],
-  "email": "office@pittmanwoodworks.com",
-  "address1": "8212 Northeast Pkwy, Ste 100",
+  "notice": "Now scheduling installs for Summer 2027",
+  "leadTime": "6-8 Weeks",
+  "googleRating": "4.9 ",
   "googleReviewCount": "",
+  "googleProfileUrl": "",
   "googleReviewUrl": "",
   "linkedin": "https://www.linkedin.com/company/pittman-woodworks/",
-  "address2": "North Richland Hills, TX 76182",
-  "googleProfileUrl": ""
+  "facebook": "https://www.facebook.com/pittmanwoodworks/",
+  "instagram": "https://www.instagram.com/pittmanwoodworks/"
 }
